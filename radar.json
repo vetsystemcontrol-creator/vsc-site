@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-11-29T17:40:42.592Z",
+  "updatedAt": "2026-11-30T22:21:30.726Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
+    {
+      "title": "CFMV mobiliza Força Nacional de Fiscalização e inicia operações por Sergipe",
+      "url": "https://www.cfmv.gov.br/cfmv-mobiliza-forca-nacional-de-fiscalizacao-e-inicia-operacoes-por-sergipe/comunicacao/noticias/2026/11/30/",
+      "source": "CFMV",
+      "sourceKind": "profissao",
+      "sourceLabel": "Conselho Federal de Medicina Veterinária",
+      "lang": "pt",
+      "publishedAt": "2026-11-30T18:07:38.000Z"
+    },
     {
       "title": "Osteoartrite em equinos; conheça os principais sinais e as estratégias de cuidados com a saúde articular",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaDllMXA0LVFsSU5jek5ycy1JSXpSZWNjTGlBZzFkZkxRSE5kUWNFTlpzRktsZmgxSlFSSzRVWFd6TWJGMERadkRLZENQNldjeURuTGZyWUktenNnVU9DdWZIb0o5ZFVha1h4enl4UHZ1enhmeGJHTjZ5d0dZeGpVSkx6aGhBN3VDMFpoTXVvaFVzN3RRZDlPUHBXcnFpM1hYUUZTeVFqWldGeUlyQWZyTjdCR3hBQWoxZWdyUWEtZmF5cEktY2xYOU00eXFKV19JSXlBWGNNdkRiMlRvWnJobGpyeDJmVk5rbnc1RDhOQmJXWXpCQkg2aFZMcEhjZw?oc=5",
@@ -27,7 +36,7 @@
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
-      "publishedAt": "2026-11-19T17:13:17.000Z"
+      "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
       "title": "Vacinação de cavalos ajuda a prevenir tétano e encefalomielite no plantel",
@@ -37,6 +46,15 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-11-18T22:39:38.000Z"
+    },
+    {
+      "title": "Medicina interna de equinos: Primeira diplomada formada em Portugal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wX3BpbmZrS3BndVRqQXlYZ2lRdUxmY2xMQzhrVE5SSjVETDF6bmdpV0MwbVhYcGZWNzVyb3Jtb3JVWjRkN1B6ZEJnTzZqdF83QmdKZi1fTHBldXRRalZXR1BEaUF5UjNkaXhzTk9MVGJuSW9QUmVjbVdKQmM?oc=5",
+      "source": "Veterinaria Atual",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-16T09:56:53.000Z"
     },
     {
       "title": "UFS oferece atendimento veterinário gratuito para cavalos em Sergipe",
@@ -51,15 +69,6 @@
       "title": "Portal UFS - UFS inicia atendimento veterinário gratuito para cavalos",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzdvTXRWQUtzR3NOUGtGdWMtSDZqbWdWa0JXWkFDSWN5QlJQZEhLLUlHRDdYVXh2eGZBSHYteWl2ckd6WUZJY0hFbGZoTXdvaWw3ellpQ1lSalhOYW0xRDJLR0Y0OExGMGlDVmZId3Izc2JBZUEtaE42RTkwcEpDVEFqWktjVWliS0V5T3VlVVFNM2FP?oc=5",
       "source": "Portal UFS",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-10-20T07:00:00.000Z"
-    },
-    {
-      "title": "UFS inicia atendimento veterinário gratuito para cavalos - O que é notícia em Sergipe",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzFnYjRGOTFaa29MLUN0S0F4bGlDeFlEOUhwMGlreXdjc0cyUTNLeENTb3dKQWUwNTRXc3BvM2tKU0N1NFRoZHZmdHQ4MXFJRnY2Vkl2dmRTMHk2OHhFS3dHUzEyNDdzdGhfMkQ0VVlRcnpIQTFBOXk5VjJoNVAxek9kcDJHOVhQS1NtU29wNUY3WkExYjhnQS1RcGo?oc=5",
-      "source": "Infonet",
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
