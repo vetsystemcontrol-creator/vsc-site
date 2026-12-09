@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:17:50.707Z",
+  "updatedAt": "2026-12-09T23:59:24.049Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -19,6 +19,15 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-12-04T16:38:45.000Z"
+    },
+    {
+      "title": "Com episódios quinzenais, o podcast Voz Equestre destacou no mês de abril temas relevantes para a medicina veterinária e para o manejo de cavalos – Rede PRESS – Central de Conteúdo",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMl9NUkcybXJiZGMwa3Fob0FSQ3lwenBqdi1aS3MyeWlaTkRDMUpZQm1rQWZERlI2UGdqM2U5MFNiWG5jT0l5VEhjalB2ZHoxUTV0ZmlqMm9jajFPR0pIQndzRXNFc2FRUjR4eDV4ZUwtQXBsREU1UnZnNThpSHBCTzlJUmdJOE1VN1NyZFJkYTV4M1pXSnZ6VURhMWY2cnRTNEZqVlVrMTQtNHBIemRJa1RWMno2bUxjN0R5RXplSGVJbURfTnh6ZF94b1VvaFM1MURlUWFpUldONjdGTDZhOVNmOHUyWDYtN2MxTm9hZzNicExOOFhubXZQakxJQlFqalh6MlNlNFhzcEc4eHlldU0xM214QQ?oc=5",
+      "source": "Rede PRESS",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
@@ -75,13 +84,13 @@
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
-      "title": "UFS oferece atendimento veterinário gratuito para cavalos em Sergipe",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUExZFJOWWR0eV9MdmlGS2ZuR2x5UzZhdUVIS0ZNX3JTWW41N0pIcWM4UkNJMkUxZk5MazhqekE5SURWcHVrczN3b3FXRjBDLTBHbkJUNGZtRlJYcUtraksyRFluSVI5RVljZktuZXVUWDE2ZFcwN0NvSm5BMEN2VXFObGd5UDZkX2wwVWlKdnA4di1faHAxVm5ENVR1RDJEdjhzNzhlNThQQQ?oc=5",
-      "source": "RO Acontece",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-10-20T17:48:33.000Z"
+      "title": "National surveillance for African horse sickness in the Republic of Korea, 2020–2025",
+      "url": "https://www.sciencedirect.com/science/article/pii/S073708062600465X?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
     },
     {
       "title": "Corrigendum to “Equine oocyte and embryo metabolism in the ART setting: Current knowledge and clinical significance” [Journal of Equine Veterinary Science 164 (2026) 105910]",
@@ -122,15 +131,6 @@
     {
       "title": "Effects of intra-articular buprenorphine on an acute synovitis model in horses",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004466?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Evidence of Coxiella burnetii exposure in equids in Brazil",
-      "url": "https://www.sciencedirect.com/science/article/pii/S073708062600434X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
