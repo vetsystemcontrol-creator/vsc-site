@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:59:24.049Z",
+  "updatedAt": "2026-12-11T02:30:54.306Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -93,6 +93,15 @@
       "publishedAt": null
     },
     {
+      "title": "Equine obesity: A narrative review of current evidence",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004752?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
+    },
+    {
       "title": "Corrigendum to “Equine oocyte and embryo metabolism in the ART setting: Current knowledge and clinical significance” [Journal of Equine Veterinary Science 164 (2026) 105910]",
       "url": "https://www.sciencedirect.com/science/article/pii/S073708062600448X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
@@ -122,15 +131,6 @@
     {
       "title": "Measurement of salivary immunoglobulin G (IgG) from neonatal foals using enzyme-linked immunosorbent assay analysis does not correlate to plasma concentrations",
       "url": "https://www.sciencedirect.com/science/article/pii/S073708062600451X?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Effects of intra-articular buprenorphine on an acute synovitis model in horses",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004466?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
