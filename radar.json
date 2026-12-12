@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-11T02:30:54.306Z",
+  "updatedAt": "2026-12-12T02:21:49.283Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
+    {
+      "title": "Com episódios quinzenais, o podcast Voz Equestre destacou no mês de abril temas relevantes para a medicina veterinária e para o manejo de cavalos – Rede PRESS – Central de Conteúdo",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMl9NUkcybXJiZGMwa3Fob0FSQ3lwenBqdi1aS3MyeWlaTkRDMUpZQm1rQWZERlI2UGdqM2U5MFNiWG5jT0l5VEhjalB2ZHoxUTV0ZmlqMm9jajFPR0pIQndzRXNFc2FRUjR4eDV4ZUwtQXBsREU1UnZnNThpSHBCTzlJUmdJOE1VN1NyZFJkYTV4M1pXSnZ6VURhMWY2cnRTNEZqVlVrMTQtNHBIemRJa1RWMno2bUxjN0R5RXplSGVJbURfTnh6ZF94b1VvaFM1MURlUWFpUldONjdGTDZhOVNmOHUyWDYtN2MxTm9hZzNicExOOFhubXZQakxJQlFqalh6MlNlNFhzcEc4eHlldU0xM214QQ?oc=5",
+      "source": "Rede PRESS",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-12-09T08:00:00.000Z"
+    },
     {
       "title": "Força Nacional de Fiscalização realiza 229 atos fiscalizatórios em primeira operação, em Sergipe",
       "url": "https://www.cfmv.gov.br/forca-nacional-de-fiscalizacao-realiza-229-atos-fiscalizatorios-em-primeira-operacao-em-sergipe/comunicacao/noticias/2026/12/05/",
@@ -10,24 +19,6 @@
       "sourceLabel": "Conselho Federal de Medicina Veterinária",
       "lang": "pt",
       "publishedAt": "2026-12-05T13:18:16.000Z"
-    },
-    {
-      "title": "Seu cavalo está tropeçando ou perdendo o equilíbrio? Veterinária faz alerta importante",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGlGNWFuUmh2dmVqdU9mLTRpaWQ2R1FjTXo2Q19GbjJxQ3ctY1dhRWFEWWhONDFfRHp2Q0RlOXNnbE9iUmhYa1pjbm1pS0l1V2JpeDl6X0VueHhmM3BhYW9zRmd2OWFwcWtCbGNwLUM0Mk15aWVSNjdNT2hJdlFpR1lHYlBuVXJfUl9JajdaTWFyNmNzYTRXUEpRUkMyWkJKQkRNaWMyenE4UlExRzJnNVczM3M?oc=5",
-      "source": "CompreRural",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-12-04T16:38:45.000Z"
-    },
-    {
-      "title": "Com episódios quinzenais, o podcast Voz Equestre destacou no mês de abril temas relevantes para a medicina veterinária e para o manejo de cavalos – Rede PRESS – Central de Conteúdo",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMl9NUkcybXJiZGMwa3Fob0FSQ3lwenBqdi1aS3MyeWlaTkRDMUpZQm1rQWZERlI2UGdqM2U5MFNiWG5jT0l5VEhjalB2ZHoxUTV0ZmlqMm9jajFPR0pIQndzRXNFc2FRUjR4eDV4ZUwtQXBsREU1UnZnNThpSHBCTzlJUmdJOE1VN1NyZFJkYTV4M1pXSnZ6VURhMWY2cnRTNEZqVlVrMTQtNHBIemRJa1RWMno2bUxjN0R5RXplSGVJbURfTnh6ZF94b1VvaFM1MURlUWFpUldONjdGTDZhOVNmOHUyWDYtN2MxTm9hZzNicExOOFhubXZQakxJQlFqalh6MlNlNFhzcEc4eHlldU0xM214QQ?oc=5",
-      "source": "Rede PRESS",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
@@ -57,15 +48,6 @@
       "publishedAt": "2026-11-28T09:00:00.000Z"
     },
     {
-      "title": "Prêmio nacional incentiva boas práticas de saúde e bem-estar animal na suinocultura",
-      "url": "https://www.cfmv.gov.br/premio-nacional-incentiva-boas-praticas-de-saude-e-bem-estar-animal-na-suinocultura/destaque/2026/11/26/",
-      "source": "CFMV",
-      "sourceKind": "profissao",
-      "sourceLabel": "Conselho Federal de Medicina Veterinária",
-      "lang": "pt",
-      "publishedAt": "2026-11-26T14:02:09.000Z"
-    },
-    {
       "title": "Assistência veterinária em competições, comunicação e comportamento equino são temas dos novos episódios do Voz Equestre",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTW5nUXBBcmZwOHNvVU9DVHpSV2NYazFQaml6SXhtUGFBVmxWT1VRM3g1TGZJRVNGTXRQd3RCNlIyOC1vZlc3WDVRUVgxM25STU00N1U3N0N5WjRKZ3hOc3lubnd6bHJZajB2dE9zY0dBYjM4VGlaMjk0dHp6d0hOcnZDbHBjRjNiNGg1N0piZGxUOGJ3N2M4TDJrckFRRXV0V29WSkxsU2FDMEdFUVpZZnkxRXRZbXIzY3FIZFR6ZklsV1NHUnNGLU5Ta3htUkNleC1XbzZZbWJnblVzaUw5ZDg5M3R3T2ZJc2JRZA?oc=5",
       "source": "jornaltribuna.com.br",
@@ -82,6 +64,15 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "title": "Medicina interna de equinos: Primeira diplomada formada em Portugal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wX3BpbmZrS3BndVRqQXlYZ2lRdUxmY2xMQzhrVE5SSjVETDF6bmdpV0MwbVhYcGZWNzVyb3Jtb3JVWjRkN1B6ZEJnTzZqdF83QmdKZi1fTHBldXRRalZXR1BEaUF5UjNkaXhzTk9MVGJuSW9QUmVjbVdKQmM?oc=5",
+      "source": "Veterinaria Atual",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-16T08:00:00.000Z"
     },
     {
       "title": "National surveillance for African horse sickness in the Republic of Korea, 2020–2025",
