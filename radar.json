@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:21:49.283Z",
+  "updatedAt": "2026-12-14T00:44:43.220Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -75,6 +75,15 @@
       "publishedAt": "2026-11-16T08:00:00.000Z"
     },
     {
+      "title": "Airway and cardiac findings in icelandic horses investigated for poor performance and respiratory signs: comparison with Warmbloods and racehorses",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004776?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
+    },
+    {
       "title": "National surveillance for African horse sickness in the Republic of Korea, 2020–2025",
       "url": "https://www.sciencedirect.com/science/article/pii/S073708062600465X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
@@ -113,15 +122,6 @@
     {
       "title": "Perioperative serum zinc dynamics in Thoroughbred racehorses undergoing orthopedic surgery",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004508?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Measurement of salivary immunoglobulin G (IgG) from neonatal foals using enzyme-linked immunosorbent assay analysis does not correlate to plasma concentrations",
-      "url": "https://www.sciencedirect.com/science/article/pii/S073708062600451X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
