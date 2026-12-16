@@ -1,15 +1,69 @@
 {
-  "updatedAt": "2026-12-16T04:15:01.909Z",
+  "updatedAt": "2026-12-16T19:24:14.089Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
-      "title": "Força Nacional de Fiscalização realiza 229 atos fiscalizatórios em primeira operação, em Sergipe",
-      "url": "https://www.cfmv.gov.br/forca-nacional-de-fiscalizacao-realiza-229-atos-fiscalizatorios-em-primeira-operacao-em-sergipe/comunicacao/noticias/2026/12/05/",
-      "source": "CFMV",
-      "sourceKind": "profissao",
-      "sourceLabel": "Conselho Federal de Medicina Veterinária",
+      "title": "Osteoartrite em equinos; conheça os principais sinais e as estratégias de cuidados com a saúde articular",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaDllMXA0LVFsSU5jek5ycy1JSXpSZWNjTGlBZzFkZkxRSE5kUWNFTlpzRktsZmgxSlFSSzRVWFd6TWJGMERadkRLZENQNldjeURuTGZyWUktenNnVU9DdWZIb0o5ZFVha1h4enl4UHZ1enhmeGJHTjZ5d0dZeGpVSkx6aGhBN3VDMFpoTXVvaFVzN3RRZDlPUHBXcnFpM1hYUUZTeVFqWldGeUlyQWZyTjdCR3hBQWoxZWdyUWEtZmF5cEktY2xYOU00eXFKV19JSXlBWGNNdkRiMlRvWnJobGpyeDJmVk5rbnc1RDhOQmJXWXpCQkg2aFZMcEhjZw?oc=5",
+      "source": "Gazeta Digital",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
-      "publishedAt": "2026-12-05T13:18:16.000Z"
+      "publishedAt": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "title": "Assistência veterinária em competições, comunicação e comportamento equino são temas dos novos episódios do Voz Equestre",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTW5nUXBBcmZwOHNvVU9DVHpSV2NYazFQaml6SXhtUGFBVmxWT1VRM3g1TGZJRVNGTXRQd3RCNlIyOC1vZlc3WDVRUVgxM25STU00N1U3N0N5WjRKZ3hOc3lubnd6bHJZajB2dE9zY0dBYjM4VGlaMjk0dHp6d0hOcnZDbHBjRjNiNGg1N0piZGxUOGJ3N2M4TDJrckFRRXV0V29WSkxsU2FDMEdFUVpZZnkxRXRZbXIzY3FIZFR6ZklsV1NHUnNGLU5Ta3htUkNleC1XbzZZbWJnblVzaUw5ZDg5M3R3T2ZJc2JRZA?oc=5",
+      "source": "jornaltribuna.com.br",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Vacinação de cavalos ajuda a prevenir tétano e encefalomielite no plantel",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNFoySUFDX0pFdzU2X3BHMHg2TDRpUWZUdU05XzVENjZTQTlZSkk3bm82T2pDdjQwSGpuT3F1QUMtdHhncHFiWVl1ZmV2MlBqSXlwVUZzSnVXSjlSZmVHVk9CRHdQS3RSS2VWQUljdDdKZ0txX2NiTkxyTGo?oc=5",
+      "source": "CompreRural",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "title": "Medicina interna de equinos: Primeira diplomada formada em Portugal",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wX3BpbmZrS3BndVRqQXlYZ2lRdUxmY2xMQzhrVE5SSjVETDF6bmdpV0MwbVhYcGZWNzVyb3Jtb3JVWjRkN1B6ZEJnTzZqdF83QmdKZi1fTHBldXRRalZXR1BEaUF5UjNkaXhzTk9MVGJuSW9QUmVjbVdKQmM?oc=5",
+      "source": "Veterinaria Atual",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-16T08:00:00.000Z"
+    },
+    {
+      "title": "Portal UFS - UFS inicia atendimento veterinário gratuito para cavalos",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzdvTXRWQUtzR3NOUGtGdWMtSDZqbWdWa0JXWkFDSWN5QlJQZEhLLUlHRDdYVXh2eGZBSHYteWl2ckd6WUZJY0hFbGZoTXdvaWw3ellpQ1lSalhOYW0xRDJLR0Y0OExGMGlDVmZId3Izc2JBZUEtaE42RTkwcEpDVEFqWktjVWliS0V5T3VlVVFNM2FP?oc=5",
+      "source": "Portal UFS",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-10-20T07:00:00.000Z"
+    },
+    {
+      "title": "UNIFACS amplia atendimento veterinário com novo serviço para cavalos urbanos de Salvador",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDQ5b1JaQkhFcGpvcEZ6SDRRRlF5ajVKSGs1VHRsQk5iWFpqMElyMGpxNGJ6cjR2dnFuZHl0SHU1bnp0bW0yVFBwRE1YaHdMcTVzVlltYzJmQ1AydWJETVFLamYzYUlQUU5SVzEwOU15aVRCS1d0X2dQVkZ3c1NIQ043QVh4RUg0NWVnSUZaMGpfOG5KRl80Vk5xc3psV1RMeTlta1IxWmxxRUNjUWpQS0hKbl9nZzE2NTduanRXMGRoRzlUTWc?oc=5",
+      "source": "Jornal O candeeiro",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-10-20T07:00:00.000Z"
+    },
+    {
+      "title": "Genome-wide analysis of autosomal, mitochondrial and Y chromosome diversity in the endangered Eriskay Pony",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004764?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
     },
     {
       "title": "Airway and cardiac findings in icelandic horses investigated for poor performance and respiratory signs: comparison with Warmbloods and racehorses",
@@ -50,15 +104,6 @@
     {
       "title": "Corrigendum to Evaluation of a canine Coll2-1 ELISA kit for use in equine serum and its correlation with radiographic joint disease, Journal of Equine Veterinary Science 166 (2026) 106063",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004429?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Perioperative serum zinc dynamics in Thoroughbred racehorses undergoing orthopedic surgery",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004508?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
