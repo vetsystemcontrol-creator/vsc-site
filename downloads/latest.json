@@ -1,9 +1,9 @@
 {
-  "versionCode": 10013374,
-  "versionName": "26.1.1337 (f7b818a8)",
+  "versionCode": 10013560,
+  "versionName": "26.1.1356 (0216c8ac)",
   "apkUrl": "https://www.vetsystemcontrol.com.br/downloads/vetsystemcontrol-equine.apk",
-  "sizeBytes": 5024778,
-  "sha256": "9937e179168d27bbb88cc7c89a446df36f8176b282f7dbd832033a97475e6abc",
-  "publishedAt": "2026-12-11T21:35:05.065Z",
+  "sizeBytes": 5030103,
+  "sha256": "2cfa5405090e9a44b0508c437ba7011b8fe74d7a628c496df99fb32f5da9e822",
+  "publishedAt": "2026-12-18T16:11:29.418Z",
   "notes": "Os dados do app deixam de ir para o backup do Android: um tablet novo ou um app reinstalado começa vazio e baixa tudo do servidor."
 }
