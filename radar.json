@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:24:14.089Z",
+  "updatedAt": "2026-12-18T15:42:04.576Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -9,7 +9,16 @@
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
-      "publishedAt": "2026-11-28T09:00:00.000Z"
+      "publishedAt": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "title": "Curso de Medicina Veterinária da Universidade do Agro, em Uberlândia realizam visita técnica à clínica especializada em equinos",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPamFUV2dMS3VZdDdOSEt2VWlSUThXUGVqZURjNFZpaTNueF8tWERBa1dNTWlnbGxhT0FicDBTRjBxWTRwZS1nME9ZcnBleEZfTnk2TEgyS0hiUFg1bVNmdlZQejdVaW9VNXRjcVVoSlo1V1V5c3p4OXV4dVN0aV9ma2NwZ0hHNUlHc255STV3ZWVucjUxcHd3ZUliZG9qNWYtNld4cVRoaGlmbzZaMjJlWHZWa25sRl9ic0duVjRSQXgxREs4ckpLQzlNVEVRMXRrQjdlazZQRU1iOW1vMHJtUTVyckQ1TG8?oc=5",
+      "source": "Uniube | Universidade de Uberaba",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
       "title": "Assistência veterinária em competições, comunicação e comportamento equino são temas dos novos episódios do Voz Equestre",
@@ -42,15 +51,6 @@
       "title": "Portal UFS - UFS inicia atendimento veterinário gratuito para cavalos",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzdvTXRWQUtzR3NOUGtGdWMtSDZqbWdWa0JXWkFDSWN5QlJQZEhLLUlHRDdYVXh2eGZBSHYteWl2ckd6WUZJY0hFbGZoTXdvaWw3ellpQ1lSalhOYW0xRDJLR0Y0OExGMGlDVmZId3Izc2JBZUEtaE42RTkwcEpDVEFqWktjVWliS0V5T3VlVVFNM2FP?oc=5",
       "source": "Portal UFS",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-10-20T07:00:00.000Z"
-    },
-    {
-      "title": "UNIFACS amplia atendimento veterinário com novo serviço para cavalos urbanos de Salvador",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDQ5b1JaQkhFcGpvcEZ6SDRRRlF5ajVKSGs1VHRsQk5iWFpqMElyMGpxNGJ6cjR2dnFuZHl0SHU1bnp0bW0yVFBwRE1YaHdMcTVzVlltYzJmQ1AydWJETVFLamYzYUlQUU5SVzEwOU15aVRCS1d0X2dQVkZ3c1NIQ043QVh4RUg0NWVnSUZaMGpfOG5KRl80Vk5xc3psV1RMeTlta1IxWmxxRUNjUWpQS0hKbl9nZzE2NTduanRXMGRoRzlUTWc?oc=5",
-      "source": "Jornal O candeeiro",
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
