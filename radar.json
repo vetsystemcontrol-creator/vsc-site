@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:50:50.850Z",
+  "updatedAt": "2026-12-22T16:38:28.904Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -30,6 +30,15 @@
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
+      "title": "Ela é atriz, meu amor! Alane Dias fez sua estreia em novelas nesta quarta-feira (18), em #LáNaMinhaTerra, da TV Globo! Na trama, a ex-BBB interpreta Tânia, uma veterinária pra lá de cuidadosa, responsável por cuidar dos cavalos de Cesário (Daniel de Oli",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWWZpa0hzdXFqdFp3OXRoai03Y0xDZ3NHYU9SX29LcFFKUjBqLXhfV0gyR2JjX2pzT0RkMWE1RU5VOFVuaGdHUjZ2VGJtNUtBRENXLUNR?oc=5",
+      "source": "Instagram",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-18T08:00:00.000Z"
+    },
+    {
       "title": "Vacinação de cavalos ajuda a prevenir tétano e encefalomielite no plantel",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNFoySUFDX0pFdzU2X3BHMHg2TDRpUWZUdU05XzVENjZTQTlZSkk3bm82T2pDdjQwSGpuT3F1QUMtdHhncHFiWVl1ZmV2MlBqSXlwVUZzSnVXSjlSZmVHVk9CRHdQS3RSS2VWQUljdDdKZ0txX2NiTkxyTGo?oc=5",
       "source": "CompreRural",
@@ -46,15 +55,6 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-11-16T08:00:00.000Z"
-    },
-    {
-      "title": "Portal UFS - UFS inicia atendimento veterinário gratuito para cavalos",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzdvTXRWQUtzR3NOUGtGdWMtSDZqbWdWa0JXWkFDSWN5QlJQZEhLLUlHRDdYVXh2eGZBSHYteWl2ckd6WUZJY0hFbGZoTXdvaWw3ellpQ1lSalhOYW0xRDJLR0Y0OExGMGlDVmZId3Izc2JBZUEtaE42RTkwcEpDVEFqWktjVWliS0V5T3VlVVFNM2FP?oc=5",
-      "source": "Portal UFS",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-10-20T07:00:00.000Z"
     },
     {
       "title": "Temporal changes in IgM heavy chain gene expression in neonatal foals",
