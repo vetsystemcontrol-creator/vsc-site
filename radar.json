@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-22T16:38:28.904Z",
+  "updatedAt": "2026-12-24T16:21:29.475Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
+    {
+      "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTDk4akpQenlMRzZyTnNxVndBcXFlRy1NbHJYUzZhVXRtdXl4S2JtcFk5S0lUOUJwSk0tTEVkT1h1UzFqTEJUa0JBZlRET0hGaExkMXEtb3FNZkRpdUZPNnp0UWVJN0dYUzU0ZDhyNHBJM2xmQTdTTW1haEk5a1E?oc=5",
+      "source": "Portal Cavalus",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
     {
       "title": "Osteoartrite em equinos; conheça os principais sinais e as estratégias de cuidados com a saúde articular",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaDllMXA0LVFsSU5jek5ycy1JSXpSZWNjTGlBZzFkZkxRSE5kUWNFTlpzRktsZmgxSlFSSzRVWFd6TWJGMERadkRLZENQNldjeURuTGZyWUktenNnVU9DdWZIb0o5ZFVha1h4enl4UHZ1enhmeGJHTjZ5d0dZeGpVSkx6aGhBN3VDMFpoTXVvaFVzN3RRZDlPUHBXcnFpM1hYUUZTeVFqWldGeUlyQWZyTjdCR3hBQWoxZWdyUWEtZmF5cEktY2xYOU00eXFKV19JSXlBWGNNdkRiMlRvWnJobGpyeDJmVk5rbnc1RDhOQmJXWXpCQkg2aFZMcEhjZw?oc=5",
@@ -30,15 +39,6 @@
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Ela é atriz, meu amor! Alane Dias fez sua estreia em novelas nesta quarta-feira (18), em #LáNaMinhaTerra, da TV Globo! Na trama, a ex-BBB interpreta Tânia, uma veterinária pra lá de cuidadosa, responsável por cuidar dos cavalos de Cesário (Daniel de Oli",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWWZpa0hzdXFqdFp3OXRoai03Y0xDZ3NHYU9SX29LcFFKUjBqLXhfV0gyR2JjX2pzT0RkMWE1RU5VOFVuaGdHUjZ2VGJtNUtBRENXLUNR?oc=5",
-      "source": "Instagram",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
       "title": "Vacinação de cavalos ajuda a prevenir tétano e encefalomielite no plantel",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNFoySUFDX0pFdzU2X3BHMHg2TDRpUWZUdU05XzVENjZTQTlZSkk3bm82T2pDdjQwSGpuT3F1QUMtdHhncHFiWVl1ZmV2MlBqSXlwVUZzSnVXSjlSZmVHVk9CRHdQS3RSS2VWQUljdDdKZ0txX2NiTkxyTGo?oc=5",
       "source": "CompreRural",
@@ -48,13 +48,13 @@
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
-      "title": "Medicina interna de equinos: Primeira diplomada formada em Portugal",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wX3BpbmZrS3BndVRqQXlYZ2lRdUxmY2xMQzhrVE5SSjVETDF6bmdpV0MwbVhYcGZWNzVyb3Jtb3JVWjRkN1B6ZEJnTzZqdF83QmdKZi1fTHBldXRRalZXR1BEaUF5UjNkaXhzTk9MVGJuSW9QUmVjbVdKQmM?oc=5",
-      "source": "Veterinaria Atual",
+      "title": "Ela é atriz, meu amor! Alane Dias fez sua estreia em novelas nesta quarta-feira (18), em #LáNaMinhaTerra, da TV Globo! Na trama, a ex-BBB interpreta Tânia, uma veterinária pra lá de cuidadosa, responsável por cuidar dos cavalos de Cesário (Daniel de Oli",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWWZpa0hzdXFqdFp3OXRoai03Y0xDZ3NHYU9SX29LcFFKUjBqLXhfV0gyR2JjX2pzT0RkMWE1RU5VOFVuaGdHUjZ2VGJtNUtBRENXLUNR?oc=5",
+      "source": "Instagram",
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
-      "publishedAt": "2026-11-16T08:00:00.000Z"
+      "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
       "title": "Temporal changes in IgM heavy chain gene expression in neonatal foals",
