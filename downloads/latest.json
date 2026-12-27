@@ -1,9 +1,9 @@
 {
-  "versionCode": 10013560,
-  "versionName": "26.1.1356 (0216c8ac)",
+  "versionCode": 10017150,
+  "versionName": "26.1.1715 (7366dfae)",
   "apkUrl": "https://www.vetsystemcontrol.com.br/downloads/vetsystemcontrol-equine.apk",
-  "sizeBytes": 5030103,
-  "sha256": "2cfa5405090e9a44b0508c437ba7011b8fe74d7a628c496df99fb32f5da9e822",
-  "publishedAt": "2026-12-18T16:11:29.418Z",
-  "notes": "Os dados do app deixam de ir para o backup do Android: um tablet novo ou um app reinstalado começa vazio e baixa tudo do servidor."
+  "sizeBytes": 5223560,
+  "sha256": "420a3fc7aab5d93cb322fcba4d10ec8fcddb8d0831b988c577a9a4e3a2f64b60",
+  "publishedAt": "2026-12-27T13:07:15.847Z",
+  "notes": "A receita emitida no tablet volta a ir para o servidor, a receita que chegou incompleta é baixada de novo, e o app deixa de juntar sozinho clientes de mesmo nome."
 }
