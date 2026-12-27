@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-26T15:38:18.183Z",
+  "updatedAt": "2026-12-27T16:00:46.238Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
+    {
+      "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPb040aTBubGcwQk14Z002RDBFTmdkSmFBQlc1NEgtb2NieGM0QTY3ZWVtdFNwOXhHenVLLVRNV2l1R3R6Y2ExVHBSblI1eURXQzdVdF9VeFFRYTBxSkQ4d2pFYm0zTlV3Z2hNYTI4Q1Q2RjRtMzJkWFhXaHhGZXB3VEMwT3l6S0pJNV9vTWI2b1dQSERISnZxTXo4eTBTelVHOGpmdXBMTnR0UnUzSkl0b1FTUjFxWlBITWMzWmVsOEJZSlV1WDBfdzlxd2l0STNBS1Znb1pKdVZObVpMSS16YWhnOXJrYk00VVhzeHRJQkVkNmU0SXBHdkpiNzBKalFPcFHSAZACQVVfeXFMUEN6SWJ0UFVzOEhZVmhibXdBRjBiUldnaVpwaHk2RlRXaXd2Sk5BcWJ3cEFnVEZXbVczUFNLMzUwcFprMFJEWjdCRUNvUDYxd3padGR1cTBBbEhWMTlBYVFvZ2lkUWhNVTVmSl9aTU9ZUzRKWjMyc2o3ZXljOTluSTBnMVpNY1Rkb21NWWpGaXFoeFk5VmJGcmFpWUFnRjVYbEZnYnJvYm93bm9YLVFpcWcwc0VOVlVneU9TUkkyUFB1SEJLamJyN0hmT2g0OG9DT0JVc3VPY09NQkI3NXVzaEJIQjh3XzRGNnotMGJNX19QUXVCcU50c2dmZU9LamktcHhjVmdCZm5QVGVqZTJJS0Q?oc=5",
+      "source": "G1",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-12-27T10:30:00.000Z"
+    },
     {
       "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTDk4akpQenlMRzZyTnNxVndBcXFlRy1NbHJYUzZhVXRtdXl4S2JtcFk5S0lUOUJwSk0tTEVkT1h1UzFqTEJUa0JBZlRET0hGaExkMXEtb3FNZkRpdUZPNnp0UWVJN0dYUzU0ZDhyNHBJM2xmQTdTTW1haEk5a1E?oc=5",
@@ -48,17 +57,26 @@
       "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
-      "title": "Ela é atriz, meu amor! Alane Dias fez sua estreia em novelas nesta quarta-feira (18), em #LáNaMinhaTerra, da TV Globo! Na trama, a ex-BBB interpreta Tânia, uma veterinária pra lá de cuidadosa, responsável por cuidar dos cavalos de Cesário (Daniel de Oli",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XWWZpa0hzdXFqdFp3OXRoai03Y0xDZ3NHYU9SX29LcFFKUjBqLXhfV0gyR2JjX2pzT0RkMWE1RU5VOFVuaGdHUjZ2VGJtNUtBRENXLUNR?oc=5",
-      "source": "Instagram",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
       "title": "Temporal changes in IgM heavy chain gene expression in neonatal foals",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004521?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
+    },
+    {
+      "title": "Effect of increasing acid detergent soluble crude protein and acid detergent lignin on equine in vitro hemicellulose and cellulose digestibility at 48 and 72h within the DaisyII incubator",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004831?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
+    },
+    {
+      "title": "High prevalence of oral and dental findings in Colombian Creole cattle-herding horses kept exclusively on pasture: A cross-sectional study",
+      "url": "https://www.sciencedirect.com/science/article/pii/S073708062600482X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
@@ -86,24 +104,6 @@
     {
       "title": "Genome-wide analysis of autosomal, mitochondrial and Y chromosome diversity in the endangered Eriskay Pony",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004764?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Airway and cardiac findings in icelandic horses investigated for poor performance and respiratory signs: comparison with Warmbloods and racehorses",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004776?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "National surveillance for African horse sickness in the Republic of Korea, 2020–2025",
-      "url": "https://www.sciencedirect.com/science/article/pii/S073708062600465X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
