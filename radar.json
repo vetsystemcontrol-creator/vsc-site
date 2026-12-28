@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:00:46.238Z",
+  "updatedAt": "2026-12-28T19:57:18.643Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -10,6 +10,15 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-12-27T10:30:00.000Z"
+    },
+    {
+      "title": "Seu cavalo está tropeçando ou perdendo o equilíbrio? Veterinária faz alerta importante",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGlGNWFuUmh2dmVqdU9mLTRpaWQ2R1FjTXo2Q19GbjJxQ3ctY1dhRWFEWWhONDFfRHp2Q0RlOXNnbE9iUmhYa1pjbm1pS0l1V2JpeDl6X0VueHhmM3BhYW9zRmd2OWFwcWtCbGNwLUM0Mk15aWVSNjdNT2hJdlFpR1lHYlBuVXJfUl9JajdaTWFyNmNzYTRXUEpRUkMyWkJKQkRNaWMyenE4UlExRzJnNVczM3M?oc=5",
+      "source": "CompreRural",
+      "sourceKind": "imprensa",
+      "sourceLabel": "Notícias (via Google Notícias)",
+      "lang": "pt",
+      "publishedAt": "2026-12-04T16:38:45.000Z"
     },
     {
       "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
@@ -46,15 +55,6 @@
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
       "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "title": "Vacinação de cavalos ajuda a prevenir tétano e encefalomielite no plantel",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNFoySUFDX0pFdzU2X3BHMHg2TDRpUWZUdU05XzVENjZTQTlZSkk3bm82T2pDdjQwSGpuT3F1QUMtdHhncHFiWVl1ZmV2MlBqSXlwVUZzSnVXSjlSZmVHVk9CRHdQS3RSS2VWQUljdDdKZ0txX2NiTkxyTGo?oc=5",
-      "source": "CompreRural",
-      "sourceKind": "imprensa",
-      "sourceLabel": "Notícias (via Google Notícias)",
-      "lang": "pt",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
     },
     {
       "title": "Temporal changes in IgM heavy chain gene expression in neonatal foals",
