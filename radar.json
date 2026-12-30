@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:07:00.165Z",
+  "updatedAt": "2026-12-30T19:10:46.714Z",
   "notice": "Manchetes de fontes públicas. O conteúdo é do veículo de origem — clique para ler no site dele.",
   "items": [
     {
@@ -18,7 +18,7 @@
       "sourceKind": "imprensa",
       "sourceLabel": "Notícias (via Google Notícias)",
       "lang": "pt",
-      "publishedAt": "2026-12-04T16:38:45.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
       "title": "Implantes de titânio impressos em 3D podem auxiliar no tratamento de cavalos com síndrome de Wobbler",
@@ -66,6 +66,15 @@
       "publishedAt": null
     },
     {
+      "title": "Clinical efficacy and synovial fluid biochemical response following intra-articular administration of mepivacaine and ropivacaine in horses",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004818?dgcid=rss_sd_all",
+      "source": "Journal of Equine Veterinary Science",
+      "sourceKind": "ciencia",
+      "sourceLabel": "Ciência (Elsevier)",
+      "lang": "en",
+      "publishedAt": null
+    },
+    {
       "title": "Changes in herbage nutritive value of six mixed-species UK horse pastures over 2 years– implications for grazing management of equids pre-disposed to laminitis",
       "url": "https://www.sciencedirect.com/science/article/pii/S073708062600479X?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
@@ -95,15 +104,6 @@
     {
       "title": "Transection of the palmar annular ligament reduces the intrathecal fetlock canal pressure in normal horses: An ex vivo study",
       "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004788?dgcid=rss_sd_all",
-      "source": "Journal of Equine Veterinary Science",
-      "sourceKind": "ciencia",
-      "sourceLabel": "Ciência (Elsevier)",
-      "lang": "en",
-      "publishedAt": null
-    },
-    {
-      "title": "Effects of short-term single loose-box housing with rubber mats on stress responses in horses of varying sizes",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0737080626004843?dgcid=rss_sd_all",
       "source": "Journal of Equine Veterinary Science",
       "sourceKind": "ciencia",
       "sourceLabel": "Ciência (Elsevier)",
